@@ -7,16 +7,12 @@ export const About = () => {
         display: 'flex', 
         height: '100%', 
         gap: '40px',
-        
-        
         alignItems: 'center', 
-        
-        
         justifyContent: 'center',
         padding: '0 20px' 
       }}>
         
-        
+        {/* 📸 LEFT COLUMN: Image & Name */}
         <div style={{ 
           flex: '0 0 300px', 
           display: 'flex', 
@@ -24,7 +20,7 @@ export const About = () => {
           alignItems: 'center',
           gap: '20px'
         }}>
-         
+          
           <img 
             src="/placeholders/sandesh.jpg" 
             alt="Sandesh Jadhav"
@@ -39,7 +35,6 @@ export const About = () => {
             }} 
           />
 
-          
           <h2 style={{
             fontFamily: 'var(--font-pirate)',
             fontSize: '2rem',
@@ -51,37 +46,48 @@ export const About = () => {
           </h2>
         </div>
 
-        
+        {/* 📝 RIGHT COLUMN: Bio Text */}
         <div 
           className="custom-scroll-text" 
           style={{ 
             flex: 1, 
-            
             maxHeight: '100%', 
             overflowY: 'auto', 
             paddingRight: '15px',
             fontFamily: "'Judson', serif",
-            fontSize: '1.4rem',
-            lineHeight: '1.6',
+            fontSize: '1.35rem', // Slightly adjusted for better fit with more text
+            lineHeight: '1.5',
             color: '#3e2723',
             textAlign: 'justify'
           }}
         >
           <p>
-            I'm Sandesh Jadhav, a Computer Engineering undergraduate at Savitribai Phule Pune 
-            University with 3 years of professional freelance experience. I don't build to learn, 
-            I learn to build better.
+            I am Sandesh Jadhav, a second year Computer Engineering student at SPPU focused on building 
+            high performance and data driven software systems. My engineering foundation is built on strong 
+            algorithmic thinking, with a global LeetCode rank in the top 0.5 percent and more than 3000 
+            problems solved across competitive platforms. This allows me to approach complex systems with 
+            precision, efficiency, and reliability.
           </p>
 
           <p>
-            My work focuses on three intersecting domains: fintech trading systems, Formula 1 telemetry 
-            and sports analytics, and real-time simulation platforms. Every project I build emphasizes 
-            correctness, performance, and system-level thinking.
+            My core interests lie in Fintech and Sports Technology. In Fintech, I work on financial data 
+            pipelines, trading logic, and analytical systems that require low latency, accuracy, and robustness. 
+            In Sports Technology, I explore how physics based simulations, C++ engines, and machine learning 
+            models can be used to analyze and predict player and game performance.
           </p>
 
           <p>
-            I approach engineering as a craft: algorithms inform architecture, data structures drive 
-            design, and every system is built to scale, perform, and last.
+            Alongside this, I focus on DevOps and cloud engineering, where I design secure, scalable, and 
+            automated environments for deploying and running applications. My work with Linux systems and 
+            cloud infrastructure helps ensure that what I build is not just correct in theory but reliable 
+            in real world conditions.
+          </p>
+
+          <p>
+            I bring a strong builder mindset shaped by more than 50 hackathons and technical projects, 
+            where ideas are turned into working systems under tight constraints. My background in music 
+            production and hardware modeling adds a creative and structural perspective to how I design 
+            and optimize technology.
           </p>
         </div>
 
