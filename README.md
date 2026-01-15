@@ -4,8 +4,8 @@
 
 **The Island** is a high-fidelity, interactive 3D portfolio experience designed to break the monotony of standard 2D resume sites. Built with **React Three Fiber**, it represents a convergence of creative coding, performance optimization, and immersive web design.
 
-![Portfolio Preview](public/placeholders/proj-pitwall.jpg) 
-*(Note: Replace this path with a screenshot of your actual island later)*
+![Portfolio Preview](public/placeholders/island.jpg) 
+
 
 ---
 
@@ -31,18 +31,9 @@ This project was built to push the limits of WebGL in a browser environment whil
 * **Adaptive Performance Scaling:** Implemented a custom `PerformanceMonitor` that dynamically adjusts Pixel Ratio (DPR) and shadow resolution based on the user's hardware capabilities.
 * **Optimized Asset Delivery:** Texture compression and geometry instancing to minimize draw calls and load times.
 
----
-
-## 📂 Project Structure
-
-The architecture separates the **3D Scene Graph** from the **2D Interface layer**, bridging them via a centralized Store.
-
-src/ ├── components/ │ ├── 3d/ # The Three.js Scene Graph │ │ ├── Experience.jsx # Main World Orchestrator │ │ ├── SceneModels.jsx # The central geometry │ │ └── CinematicEffects.jsx # Post-processing pipeline │ │ │ └── ui/ # The HTML Overlay Layer │ ├── OverlayManager.jsx # Framer Motion route handler │ └── pages/ # Content Sections (About, Projects, etc.) │ ├── store/ │ └── useStore.js # Global State (Camera, Day/Night, Navigation)
 
 
----
-
-## 🚀 Performance Optimization Strategy
+##  Performance Optimization Strategy
 
 Rendering high-fidelity 3D on the web is a battle against latency. To ensure smooth performance:
 1.  **DPR Clamping:** Resolution is strictly capped at 1.5x pixel ratio to prevent Retina screens from overloading the GPU.
@@ -52,7 +43,7 @@ Rendering high-fidelity 3D on the web is a battle against latency. To ensure smo
 ---
 
 ## © Copyright & License
-**© 2026 Sandesh Jadhav (Particle). All Rights Reserved.**
+**© 2026 Sandesh Jadhav . All Rights Reserved.**
 
 This project is the intellectual property of the author. The code is provided for **showcase purposes only**. 
 * **You may not** clone, copy, distribute, or use this source code for your own commercial or non-commercial projects without explicit permission.
