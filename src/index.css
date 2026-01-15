@@ -1,0 +1,218 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Judson:ital,wght@0,400;0,700;1,400&display=swap');
+
+
+@font-face {
+  font-family: 'PirateFont';
+  
+  src: url('/fonts/custom-title.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+
+  --font-pirate: 'PirateFont', serif;
+  --color-gold: #d4af37;
+  --color-wood: #5c4033;
+  --color-dark: #050c18;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; 
+  background-color: var(--color-dark);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  user-select: none; 
+}
+
+
+.app-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+canvas {
+  touch-action: none; 
+  outline: none;
+}
+
+
+.ui-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; 
+  z-index: 10;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.ui-layer.visible {
+  opacity: 1;
+}
+
+
+.ui-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px 50px; 
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; 
+  pointer-events: none; 
+  z-index: 20;
+}
+
+
+.logo-container {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  
+  border: 3px solid #d4af37; 
+  box-shadow: 
+    0 0 0 4px #5c4033, 
+    0 5px 15px rgba(0,0,0,0.5); 
+  background: #050c18;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+  pointer-events: auto;
+}
+
+
+.coin-btn {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  
+  
+  background: radial-gradient(circle at 30% 30%, #ffd700, #d4af37, #8b6c42);
+  border: 2px solid #5c4033; 
+  
+  color: #3e2723; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  
+  
+  box-shadow: 
+    inset 2px 2px 5px rgba(255,255,255,0.4),
+    inset -2px -2px 5px rgba(0,0,0,0.4),
+    0 5px 10px rgba(0,0,0,0.4);
+    
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.coin-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    inset 2px 2px 5px rgba(255,255,255,0.5),
+    inset -2px -2px 5px rgba(0,0,0,0.4),
+    0 8px 15px rgba(212, 175, 55, 0.4); 
+}
+
+.coin-btn:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+
+.track-indicator {
+  position: absolute;
+  bottom: -5px;
+  right: -5px;
+  background: #5c4033;
+  color: #d4af37;
+  font-family: var(--font-pirate);
+  font-size: 0.8rem;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #d4af37;
+}
+
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 4px;
+}
+
+
+.parchment-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+
+.parchment-scroll::-webkit-scrollbar-track {
+  background: rgba(92, 64, 51, 0.1); 
+  border-radius: 10px;
+  margin: 20px 0; 
+}
+
+.parchment-scroll::-webkit-scrollbar-thumb {
+  background: #d4af37; 
+  border: 1px solid #5c4033; 
+  border-radius: 10px;
+}
+
+.parchment-scroll::-webkit-scrollbar-thumb:hover {
+  background: #b5952f; 
+}
+
+
+.custom-scroll-text::-webkit-scrollbar {
+  width: 12px; 
+}
+
+.custom-scroll-text::-webkit-scrollbar-track {
+  background: rgba(62, 39, 35, 0.1); 
+  border-radius: 6px;
+  border: 1px solid rgba(92, 64, 51, 0.2);
+}
+
+.custom-scroll-text::-webkit-scrollbar-thumb {
+  background: #5c4033; 
+  border-radius: 6px;
+  border: 1px solid #3e2723;
+}
+
+.custom-scroll-text::-webkit-scrollbar-thumb:hover {
+  background: #3e2723;
+  cursor: pointer;
+}
