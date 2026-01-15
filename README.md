@@ -9,12 +9,12 @@
 
 ---
 
-## 📖 The Philosophy
+##  The Philosophy
 In a sea of grid-based portfolios, I wanted to create an environment that reflects my approach to engineering: **isolated focus, depth of detail, and living systems.**
 
 The Island serves as a metaphor for "Deep Work"—a solitary space where complex systems (like F1 telemetry dashboards or Fintech engines) are architected. The user isn't just scrolling a page; they are exploring a workspace.
 
-## 🛠️ Engineering & Architecture
+##  Engineering & Architecture
 
 This project was built to push the limits of WebGL in a browser environment while maintaining 60FPS on standard hardware.
 
